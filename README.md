@@ -61,9 +61,7 @@ Quer bater um papo sobre tecnologia, desenvolvimento ou oportunidades? Me chama 
 
 <br>
 
-### 📄 Meu Currículo
 
-Você pode visualizar ou baixar a versão mais atualizada do meu currículo profissional [clicando aqui](https://docs.google.com/document/d/1cVSHu8pvLos7PJP8K6JPFZXw_cPksyh8JedAWvKBQzQ/edit?usp=sharing). 
 
 <br>
 
